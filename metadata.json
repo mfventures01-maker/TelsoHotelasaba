@@ -1,0 +1,6 @@
+{
+  "name": "Telso Hotel Asaba",
+  "description": "Production-ready digital hospitality platform for Telso Hotel Asaba with verified rooms, WhatsApp menus, shift management, and Supabase integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
